@@ -1,0 +1,19 @@
+# STM32 IDE Junk
+Debug/
+Release/
+bin/
+obj/
+*.list
+*.map
+*.elf
+*.hex
+*.bin
+
+# IDE Settings
+.settings/
+.cache/
+*.launch
+
+# OS files
+.DS_Store
+Thumbs.db
