@@ -1,0 +1,36 @@
+# Build output directories
+Debug/
+Release/
+build/
+
+# Compiled binaries and object files
+*.o
+*.d
+*.a
+*.bin
+*.srec
+*.map
+*.lst
+*.su
+*.crl
+*.cyclo
+
+# IDE & Workspace metadata
+.metadata/
+.settings/
+*.log
+*.bak
+*~
+
+# Optional: Debugger & Launch configs (uncomment if machine-specific)
+# *.launch
+# *.jlink
+
+# Optional: TouchGFX generated/build files
+TouchGFX/generated/
+TouchGFX/build/
+TouchGFX/simulator/msvs/.vs/
+
+# OS specific files
+.DS_Store
+Thumbs.db
